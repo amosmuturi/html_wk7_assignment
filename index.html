@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="intro">
+    <h1>Welcome to My Web Page</h1>
+    <p>This is a simple web page created as part of an HTML assignment.</p>
+    <button id ="read-more-btn"> Read More</button>
+</div>
+<div id="animate-box"></div>
+<button id="animate-btn">Animate Box</button>
+ <div class="card" id="flip-card">
+  <div class="card-inner">
+    <div class="card-front">Front</div>
+    <div class="card-back">Back</div>
+  </div>
+</div>
+<div id="loader"></div>
+<button id="start-loader">Start Loading</button>
+<button id="stop-loader">Stop Loading</button>
+<button id="show-modal">Show Modal</button>
+<div id="modal">
+  <div id="modal-content">
+    <span id="close-modal">&times;</span>
+    <p>This is a modal popup!</p>
+  </div>
+</div>
+<script>
+    window.addEventListener('DOMContentLoaded', function() {
+        document.querySelector('.intro').classList.add('visible');
+    });
+</script>
+</body>
+</html>
